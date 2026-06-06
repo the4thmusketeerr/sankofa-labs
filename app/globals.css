@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Zodiak", "Fraunces", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand-dark: #0D1B2A;
+  --color-brand-navy: #1B263B;
+  --color-brand-slate: #415A77;
+  --color-brand-steel: #778DA9;
+  --color-brand-light: #E0E1DD;
+}
+
+/* Custom Base Layer Adjustments */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-brand-dark);
+    color: var(--color-brand-light);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+
+}
+
+/* Custom Editorial Details */
+.editorial-gradient {
+  background: linear-gradient(
+    135deg,
+    #0D1B2A 0%,
+    #1B263B 45%,
+    #415A77 100%
+  );
+}
+
+.editorial-glass {
+  background: rgba(13, 27, 42, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(119, 141, 169, 0.15);
+}
+
+.editorial-border {
+  border-color: rgba(119, 141, 169, 0.2);
+}
+
+.editorial-glow {
+  box-shadow: 0 0 40px rgba(119, 141, 169, 0.1);
+}
+
+/* Hide scrollbar for clean aesthetics but keep functionality */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-brand-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-slate);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-steel);
+}
+
+/* Override any remaining cursor-none utilities to ensure the mouse pointer never disappears */
+.cursor-none {
+  cursor: auto !important;
+}
