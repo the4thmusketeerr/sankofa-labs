@@ -15,19 +15,19 @@ interface HeroProps {
 
 export default function Hero({ onViewWork, onStartProject }: HeroProps) {
   return (
-    <section 
-      id="hero-banner-section" 
+    <section
+      id="hero-banner-section"
       className="relative min-h-screen flex items-center justify-center pt-32 pb-20 px-6 md:px-12 xl:px-24 overflow-hidden"
     >
       {/* Editorial Decorative Coordinates Alignment (Anti-AI-Slop, keeping it humble and elegant) */}
-      <div className="absolute top-36 left-8 md:left-12 hidden lg:flex items-center gap-2 text-xs font-mono text-[#778DA9]/40 tracking-widest select-none">
+      {/* <div className="absolute top-36 left-8 md:left-12 hidden lg:flex items-center gap-2 text-xs font-mono text-[#778DA9]/40 tracking-widest select-none">
         <span>LOC // ACCRA, GHANA</span>
         <span className="w-1.5 h-1.5 bg-[#415A77]/40 rounded-full" />
         <span>SANKOFA CORE v1.02</span>
-      </div>
+      </div> */}
 
       <div className="absolute top-36 right-8 md:right-12 hidden lg:block text-xs font-mono text-[#778DA9]/40 tracking-widest select-none uppercase">
-        ESTABLISHED 2022
+        ESTABLISHED 2026
       </div>
 
       {/* Grid background effect */}
@@ -38,10 +38,8 @@ export default function Hero({ onViewWork, onStartProject }: HeroProps) {
       <div className="absolute bottom-1/4 right-1/4 w-[50rem] h-[50rem] translate-x-1/3 translate-y-1/3 rounded-full bg-[#415A77]/10 blur-[150px] pointer-events-none" />
 
       <div className="mx-auto max-w-7xl w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center relative z-10">
-        
         {/* Left Column: Asymmetrical Editorial Message */}
         <div className="lg:col-span-7 flex flex-col items-start justify-center">
-          
           {/* Accent tag with a gorgeous staggered enter */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
@@ -49,7 +47,6 @@ export default function Hero({ onViewWork, onStartProject }: HeroProps) {
             transition={{ duration: 0.5 }}
             className="flex items-center gap-2.5 px-3 py-1.5 border border-[#778DA9]/20 bg-[#1B263B]/40 text-[#778DA9] font-mono text-[10px] uppercase tracking-widest mb-8"
           >
-            <Sparkles className="w-3.5 h-3.5 text-[#778DA9]" />
             <span>Pioneering Sustainable Digital Craft</span>
           </motion.div>
 
@@ -62,11 +59,13 @@ export default function Hero({ onViewWork, onStartProject }: HeroProps) {
           >
             Building Digital <br className="hidden md:inline" />
             Products Worth <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#778DA9] via-[#E0E1DD] to-[#415A77] italic font-semibold">Remembering.</span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#778DA9] via-[#E0E1DD] to-[#415A77] italic font-semibold">
+              Remembering.
+            </span>
           </motion.h1>
 
           {/* Editorial Split bar decoration */}
-          <motion.div 
+          <motion.div
             initial={{ scaleX: 0 }}
             animate={{ scaleX: 1 }}
             transition={{ duration: 0.8, delay: 0.2 }}
@@ -80,7 +79,8 @@ export default function Hero({ onViewWork, onStartProject }: HeroProps) {
             transition={{ duration: 0.5, delay: 0.3 }}
             className="font-sans text-lg md:text-xl text-[#778DA9] leading-relaxed max-w-xl mb-12 select-text"
           >
-            We design and engineer bespoke software that helps ambitious businesses grow, scale, and integrate custom artificial intelligence modules seamlessly.
+            We design and engineer bespoke software that helps ambitious
+            businesses work smarter, move faster, and scale with purpose.
           </motion.p>
 
           {/* Buttons: Clean, Sharp corners, Hover translations */}
@@ -115,11 +115,10 @@ export default function Hero({ onViewWork, onStartProject }: HeroProps) {
 
         {/* Right Column: Layered Non-Stock Visual Composition */}
         <div className="lg:col-span-5 relative w-full aspect-[4/5] min-h-[460px] flex items-center justify-center select-none mt-8 lg:mt-0">
-          
           {/* Card 1: Abstract Background Glow Ring */}
           <div className="absolute w-[90%] h-[90%] border border-[#778DA9]/10 rounded-none transform rotate-3 scale-95" />
           <div className="absolute w-[80%] h-[80%] border-2 border-dashed border-[#778DA9]/5 rounded-none transform -rotate-6 scale-100 animate-spin-slow" />
-          
+
           {/* Card 2: Custom Dashboard Mockup Experience (No images, gorgeous SVG and stats) */}
           <motion.div
             initial={{ opacity: 0, scale: 0.9, y: 40 }}
@@ -130,7 +129,9 @@ export default function Hero({ onViewWork, onStartProject }: HeroProps) {
             <div className="flex items-center justify-between border-b border-[#778DA9]/10 pb-3 mb-4">
               <div className="flex items-center gap-2">
                 <Activity className="w-4 h-4 text-[#778DA9] animate-pulse" />
-                <span className="font-mono text-[10px] text-[#E0E1DD] tracking-wider uppercase">Sankofa Gateway Live</span>
+                <span className="font-mono text-[10px] text-[#E0E1DD] tracking-wider uppercase">
+                  Sankofa Gateway Live
+                </span>
               </div>
               <div className="flex gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-red-400" />
@@ -141,29 +142,43 @@ export default function Hero({ onViewWork, onStartProject }: HeroProps) {
 
             {/* Simulated Live Analytics Graphic Chart in pure CSS/SVG */}
             <div className="h-28 flex items-end gap-1 mb-4 pt-4 border-b border-[#778DA9]/10">
-              {[34, 45, 23, 56, 78, 65, 92, 45, 87, 102, 65, 89, 94].map((val, idx) => (
-                <motion.div 
-                  key={idx}
-                  initial={{ height: 0 }}
-                  animate={{ height: `${val}%` }}
-                  transition={{ duration: 1.2, delay: 0.5 + (idx * 0.05), ease: 'easeOut' }}
-                  className="flex-1 bg-gradient-to-t from-[#415A77]/40 to-[#778DA9] relative group"
-                >
-                  <div className="absolute -top-6 left-1/2 -translate-x-1/2 bg-[#0D1B2A] text-[8px] font-mono px-1 border border-[#778DA9]/30 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-200">
-                    {val}ms
-                  </div>
-                </motion.div>
-              ))}
+              {[34, 45, 23, 56, 78, 65, 92, 45, 87, 102, 65, 89, 94].map(
+                (val, idx) => (
+                  <motion.div
+                    key={idx}
+                    initial={{ height: 0 }}
+                    animate={{ height: `${val}%` }}
+                    transition={{
+                      duration: 1.2,
+                      delay: 0.5 + idx * 0.05,
+                      ease: "easeOut",
+                    }}
+                    className="flex-1 bg-gradient-to-t from-[#415A77]/40 to-[#778DA9] relative group"
+                  >
+                    <div className="absolute -top-6 left-1/2 -translate-x-1/2 bg-[#0D1B2A] text-[8px] font-mono px-1 border border-[#778DA9]/30 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+                      {val}ms
+                    </div>
+                  </motion.div>
+                ),
+              )}
             </div>
 
             <div className="grid grid-cols-2 gap-4">
               <div>
-                <span className="block text-[9px] font-mono text-[#778DA9] uppercase tracking-wider">Sync Integrity</span>
-                <span className="font-serif text-lg font-bold text-[#E0E1DD]">99.98%</span>
+                <span className="block text-[9px] font-mono text-[#778DA9] uppercase tracking-wider">
+                  Sync Integrity
+                </span>
+                <span className="font-serif text-lg font-bold text-[#E0E1DD]">
+                  99.98%
+                </span>
               </div>
               <div>
-                <span className="block text-[9px] font-mono text-[#778DA9] uppercase tracking-wider">Response Latency</span>
-                <span className="font-serif text-lg font-bold text-[#E0E1DD]">18ms</span>
+                <span className="block text-[9px] font-mono text-[#778DA9] uppercase tracking-wider">
+                  Response Latency
+                </span>
+                <span className="font-serif text-lg font-bold text-[#E0E1DD]">
+                  18ms
+                </span>
               </div>
             </div>
           </motion.div>
@@ -177,16 +192,28 @@ export default function Hero({ onViewWork, onStartProject }: HeroProps) {
           >
             <div className="flex items-center gap-2 mb-3">
               <Terminal className="w-3.5 h-3.5 text-[#778DA9]" />
-              <span className="font-mono text-[9px] text-[#778DA9] tracking-wider uppercase">sankofa-sync.ts</span>
+              <span className="font-mono text-[9px] text-[#778DA9] tracking-wider uppercase">
+                sankofa-sync.ts
+              </span>
             </div>
             <pre className="font-mono text-[9px] text-left text-blue-100/90 leading-relaxed overflow-x-hidden">
               <code className="block">
-                <span className="text-[#a5d6ff]">const</span> <span className="text-[#79c0ff]">retrievePast</span> = () =&gt; &#123; <br />
-                &nbsp;&nbsp;<span className="text-[#ff7b72]">return</span> <span className="text-[#79c0ff]">fetch</span>(<span className="text-[#a5d6ff]">"lessons"</span>); <br />
+                <span className="text-[#a5d6ff]">const</span>{" "}
+                <span className="text-[#79c0ff]">retrievePast</span> = () =&gt;
+                &#123; <br />
+                &nbsp;&nbsp;<span className="text-[#ff7b72]">return</span>{" "}
+                <span className="text-[#79c0ff]">fetch</span>(
+                <span className="text-[#a5d6ff]">"lessons"</span>); <br />
                 &#125;; <br />
-                <span className="text-[#a5d6ff]">const</span> <span className="text-[#79c0ff]">buildFuture</span> = <span className="text-[#ff7b72]">await</span> <span className="text-emerald-400">Sankofa</span>.<span className="text-[#79c0ff]">init</span>(&#123; <br />
-                &nbsp;&nbsp;wisdom: <span className="text-[#79c0ff]">retrievePast</span>(), <br />
-                &nbsp;&nbsp;scale: <span className="text-[#a5d6ff]">"infinite"</span> <br />
+                <span className="text-[#a5d6ff]">const</span>{" "}
+                <span className="text-[#79c0ff]">buildFuture</span> ={" "}
+                <span className="text-[#ff7b72]">await</span>{" "}
+                <span className="text-emerald-400">Sankofa</span>.
+                <span className="text-[#79c0ff]">init</span>(&#123; <br />
+                &nbsp;&nbsp;wisdom:{" "}
+                <span className="text-[#79c0ff]">retrievePast</span>(), <br />
+                &nbsp;&nbsp;scale:{" "}
+                <span className="text-[#a5d6ff]">"infinite"</span> <br />
                 &#125;);
               </code>
             </pre>
@@ -195,24 +222,35 @@ export default function Hero({ onViewWork, onStartProject }: HeroProps) {
           {/* Small Float Badge 1: World Connection indicator */}
           <motion.div
             animate={{ y: [0, -12, 0] }}
-            transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
+            transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
             className="absolute top-24 right-4 bg-[#1B263B] border border-[#778DA9]/20 px-3 py-1.5 flex items-center gap-1.5 shadow-lg"
           >
-            <Globe className="w-3 h-3 text-[#778DA9] animate-spin" style={{ animationDuration: '10s' }} />
-            <span className="font-mono text-[8.5px] text-[#E0E1DD] tracking-wider uppercase">LAGOS // ACCRA // LONDON</span>
+            <Globe
+              className="w-3 h-3 text-[#778DA9] animate-spin"
+              style={{ animationDuration: "10s" }}
+            />
+            <span className="font-mono text-[8.5px] text-[#E0E1DD] tracking-wider uppercase">
+              LAGOS // ACCRA // LONDON
+            </span>
           </motion.div>
 
           {/* Small Float Badge 2: Neural Active Model badge */}
           <motion.div
             animate={{ y: [0, 8, 0] }}
-            transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
+            transition={{
+              duration: 4,
+              repeat: Infinity,
+              ease: "easeInOut",
+              delay: 1,
+            }}
             className="absolute bottom-28 left-0 bg-[#415A77]/40 border border-[#778DA9]/20 px-2.5 py-1 flex items-center gap-1.5"
           >
             <Code2 className="w-3 h-3 text-[#E0E1DD]" />
-            <span className="font-mono text-[8px] text-[#E0E1DD] tracking-wider uppercase">INTELLIGENT AGENT v4</span>
+            <span className="font-mono text-[8px] text-[#E0E1DD] tracking-wider uppercase">
+              INTELLIGENT AGENT v4
+            </span>
           </motion.div>
         </div>
-
       </div>
     </section>
   );

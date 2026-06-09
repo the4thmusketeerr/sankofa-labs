@@ -7,52 +7,52 @@ import { ServiceItem, PortfolioProject, TimelineEvent, ValueItem, StatItem } fro
 
 export const SERVICES_DATA: ServiceItem[] = [
   {
-    id: 'web-dev',
-    title: 'Web Engineering',
-    description: 'We develop ultra-performant React architectures, real-time web engines, and web applications that scale past millions of queries with zero overhead.',
-    longDescription: 'Our engineering stack centers Next.js, robust Node/Go infrastructures, and strict TypeScript frameworks. We focus on sub-second load times, flawless accessibility, and durable serverless integrations designed to support complex concurrent usage.',
-    tags: ['Next.js', 'Vite', 'GraphQL', 'TypeScript', 'Tailwind CSS'],
+    id: 'software-dev',
+    title: 'Software Development',
+    description: 'End-to-end web and mobile development — from high-performance web platforms to cross-platform iOS and Android apps built with native fidelity.',
+    longDescription: 'We engineer full-spectrum digital products covering both web and mobile. Our web stack leverages Next.js, TypeScript, and GraphQL for sub-second performance, while our mobile engineering uses React Native, Expo, and native Swift/Kotlin bindings. From offline-first syncing to scalable serverless backends, we build software that works flawlessly at any scale.',
+    tags: ['Next.js', 'React Native', 'TypeScript', 'Swift', 'Kotlin', 'GraphQL', 'Node.js'],
     iconName: 'Globe'
   },
   {
-    id: 'mobile-dev',
-    title: 'Mobile Architecture',
-    description: 'Immersive cross-platform iOS and Android experiences built with native fidelity, offline-first syncing, and flawless fluid gesture systems.',
-    longDescription: 'We craft gorgeous design patterns using React Native, Expo, and native Swift/Kotlin bindings. From localized cached databases to asynchronous push pipelines, we engineer for high visual responsiveness and battery efficiency.',
-    tags: ['React Native', 'Swift', 'Kotlin', 'SQLite', 'Offline Sync'],
-    iconName: 'Smartphone'
+    id: 'workflow-automation',
+    title: 'Workflow Automation',
+    description: 'We identify and eliminate operational bottlenecks by automating repetitive business processes, saving your team hours of manual work every day.',
+    longDescription: 'From automated data pipelines and scheduled task orchestration to intelligent document processing and CRM integrations, we design custom automation workflows tailored to your business. We leverage tools like n8n, Zapier, and custom APIs to connect your systems and make them work in harmony — so your team focuses on what matters.',
+    tags: ['n8n', 'Zapier', 'API Integrations', 'RPA', 'Process Automation', 'Webhooks'],
+    iconName: 'Zap'
   },
   {
-    id: 'ui-ux',
-    title: 'Premium Brand Experience & UI/UX',
-    description: 'High-concept product design, precise user journeys, and editorial aesthetics that elevate your products to international standards.',
-    longDescription: 'Design is not just decoration—it is functional rhythm. We design high-fidelity design systems, custom interactions, and comprehensive brand frameworks that communicate authority, trustworthiness, and progressive innovation.',
-    tags: ['Figma', 'Prototyping', 'Design Systems', 'Micro-Interactions'],
-    iconName: 'Sparkles'
+    id: 'cybersecurity',
+    title: 'Cybersecurity & Networking',
+    description: 'Comprehensive security assessments, network architecture design, and proactive threat mitigation to keep your infrastructure and data safe.',
+    longDescription: 'We provide end-to-end cybersecurity solutions including penetration testing, vulnerability assessments, firewall configuration, VPN setup, and network monitoring. Our team designs secure network architectures, implements zero-trust policies, and establishes incident response protocols to protect your business against evolving cyber threats.',
+    tags: ['Penetration Testing', 'Firewall Setup', 'VPN', 'Network Design', 'Zero-Trust', 'SIEM'],
+    iconName: 'Shield'
+  },
+  {
+    id: 'it-support',
+    title: 'IT Support & Consultancy',
+    description: 'Reliable IT support and strategic technology consultancy to help businesses run efficiently, make better tech decisions, and scale with confidence.',
+    longDescription: 'We act as your dedicated technology partner — providing helpdesk support, infrastructure management, software procurement advice, and long-term IT roadmap planning. Whether you need day-to-day technical support or expert guidance on a major technology transformation, our consultants bring clarity and execution to every engagement.',
+    tags: ['Helpdesk Support', 'IT Strategy', 'Infrastructure Management', 'Cloud Migration', 'Tech Audits'],
+    iconName: 'Headphones'
   },
   {
     id: 'ai-ml',
-    title: 'AI & Custom Intelligence Systems',
-    description: 'Integrations of large language models, localized audio processing networks, and customized vector semantic intelligence into production platforms.',
-    longDescription: 'We bridge state-of-the-art neural architectures with everyday production software. We specializes in speech-to-text models for local dialects, natural language retrieval setups, and structured Gemini-powered agent pipelines.',
-    tags: ['Gemini API', 'PyTorch', 'Vector Databases', 'NLP Pipelines'],
+    title: 'AI & ML Solutions',
+    description: 'Custom AI/ML models, intelligent chatbots, autonomous AI agents, and RAG systems that embed intelligence directly into your products and operations.',
+    longDescription: 'We build production-ready AI applications tailored to your domain — from custom-trained machine learning models and retrieval-augmented generation (RAG) pipelines to multi-turn conversational chatbots and autonomous agent frameworks. Our team bridges cutting-edge research with practical deployment, using tools like Gemini, PyTorch, LangChain, and vector databases to deliver measurable outcomes.',
+    tags: ['Gemini API', 'LangChain', 'RAG', 'AI Agents', 'PyTorch', 'Vector Databases', 'Fine-tuning'],
     iconName: 'Brain'
   },
   {
-    id: 'cloud',
-    title: 'Cloud & High-Availability Devops',
-    description: 'Robust serverless topologies, automated CI/CD staging, multi-regional backup resilience, and scalable container orchestration.',
-    longDescription: 'Using Terraform and modern container infrastructure in Google Cloud and AWS, we structure security-compliant, load-balanced backends. We secure database read/write bottlenecks and protect APIs with advanced rate-limiting logic.',
-    tags: ['Google Cloud', 'Docker', 'Kubernetes', 'Terraform', 'CI/CD'],
-    iconName: 'Cpu'
-  },
-  {
-    id: 'custom-software',
-    title: 'Bespoke Software Engineering',
-    description: 'Tailored enterprise ERP tools, high-speed custom database drivers, and secure core internal systems built from the ground up.',
-    longDescription: 'When generic solutions are blockades, we build bespoke engines. We study the core functional operations of your business to design software that aligns exactly with your operational metrics and regulatory compliances.',
-    tags: ['System Architecture', 'API Management', 'SQL Optimize', 'Security Audit'],
-    iconName: 'Layers'
+    id: 'trainings',
+    title: 'Trainings',
+    description: 'Hands-on technical training programs in software development, cybersecurity, AI/ML, and digital tools — empowering individuals and teams to build and innovate.',
+    longDescription: 'Our training programs are designed for professionals, students, and organizations seeking to up-skill in modern technology. We offer structured bootcamps, corporate workshops, and one-on-one mentorship sessions covering web and mobile development, cybersecurity fundamentals, AI/ML concepts, and business automation tools. All programs are practical, project-based, and adapted to the African tech landscape.',
+    tags: ['Web Dev Bootcamp', 'Cybersecurity Training', 'AI/ML Workshops', 'Corporate Training', 'Mentorship'],
+    iconName: 'GraduationCap'
   }
 ];
 

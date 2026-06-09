@@ -8,7 +8,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { SERVICES_DATA } from '../data/agencyData';
-import { Globe, Smartphone, Sparkles, Brain, Cpu, Layers, ArrowUpRight, ArrowLeft } from 'lucide-react';
+import { Globe, Zap, Shield, Headphones, Brain, GraduationCap, ArrowUpRight, ArrowLeft } from 'lucide-react';
 import { ServiceItem } from '../types';
 
 export default function Services() {
@@ -18,12 +18,12 @@ export default function Services() {
   const renderIcon = (name: string, className: string = "w-6 h-6") => {
     switch (name) {
       case 'Globe': return <Globe className={className} />;
-      case 'Smartphone': return <Smartphone className={className} />;
-      case 'Sparkles': return <Sparkles className={className} />;
+      case 'Zap': return <Zap className={className} />;
+      case 'Shield': return <Shield className={className} />;
+      case 'Headphones': return <Headphones className={className} />;
       case 'Brain': return <Brain className={className} />;
-      case 'Cpu': return <Cpu className={className} />;
-      case 'Layers': return <Layers className={className} />;
-      default: return <Cpu className={className} />;
+      case 'GraduationCap': return <GraduationCap className={className} />;
+      default: return <Globe className={className} />;
     }
   };
 

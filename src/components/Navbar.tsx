@@ -56,11 +56,7 @@ export default function Navbar() {
           className="flex items-center gap-3  group select-none"
         >
           <div className="relative w-9 h-9 flex items-center justify-center border-2 border-[#778DA9] transition-transform duration-500 group-hover:rotate-45">
-            <span className="font-serif text-lg font-bold text-[#E0E1DD] group-hover:-rotate-45 transition-transform duration-500">
-              S
-            </span>
-            <div className="absolute -top-0.5 -right-0.5 w-1.5 h-1.5 bg-[#778DA9]" />
-            <div className="absolute -bottom-0.5 -left-0.5 w-1.5 h-1.5 bg-[#415A77]" />
+            <img src="/logo.png" alt="SL Logo" className="w-full h-full object-contain group-hover:-rotate-45 transition-transform duration-500" />
           </div>
           <div className="flex flex-col">
             <span className="font-serif text-lg font-bold tracking-wider text-[#E0E1DD] uppercase">

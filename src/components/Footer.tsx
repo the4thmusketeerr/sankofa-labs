@@ -5,14 +5,21 @@
 
 'use client';
 
-import { Compass, Sparkles, Heart } from 'lucide-react';
+import { Compass, Heart, MapPin, Phone, Mail, Instagram, Twitter, Linkedin, Facebook } from 'lucide-react';
 import { useRouter } from 'next/navigation';
 
 const footerNavItems = [
-  { id: 'home', label: 'Home Experience', href: '/' },
-  { id: 'about', label: 'Our Story & Philosophy', href: '/about' },
-  { id: 'portfolio', label: 'Case Study Portfolio', href: '/portfolio' },
-  { id: 'contact', label: 'Contact Principal', href: '/contact' },
+  { id: 'home', label: 'Home', href: '/' },
+  { id: 'about', label: 'About', href: '/about' },
+  { id: 'portfolio', label: 'Portfolio', href: '/portfolio' },
+  { id: 'contact', label: 'Contact', href: '/contact' },
+];
+
+const socialLinks = [
+  { id: 'instagram', label: 'Instagram', href: 'https://instagram.com/sankofalabs', Icon: Instagram },
+  { id: 'twitter', label: 'Twitter / X', href: 'https://twitter.com/sankofalabs', Icon: Twitter },
+  { id: 'linkedin', label: 'LinkedIn', href: 'https://linkedin.com/company/sankofalabs', Icon: Linkedin },
+  { id: 'facebook', label: 'Facebook', href: 'https://facebook.com/sankofalabs', Icon: Facebook },
 ];
 
 export default function Footer() {
@@ -34,14 +41,12 @@ export default function Footer() {
 
       <div className="mx-auto max-w-7xl relative z-10">
         {/* Top Split Section */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 pb-16 border-b border-[#778DA9]/10">
+        <div className="grid grid-cols-12 gap-y-12 gap-x-4 md:gap-12 pb-16 border-b border-[#778DA9]/10">
           {/* Logo & Vision Block */}
-          <div className="md:col-span-12 lg:col-span-5 flex flex-col items-start gap-6 select-text">
+          <div className="col-span-12 lg:col-span-5 flex flex-col items-start gap-6 select-text">
             <div className="flex items-center gap-3">
               <div className="relative w-9 h-9 flex items-center justify-center border-2 border-[#778DA9]">
-                <span className="font-serif text-lg font-bold text-[#E0E1DD]">S</span>
-                <div className="absolute -top-0.5 -right-0.5 w-1.5 h-1.5 bg-[#778DA9]" />
-                <div className="absolute -bottom-0.5 -left-0.5 w-1.5 h-1.5 bg-[#415A77]" />
+                <img src="/logo.png" alt="SL Logo" className="w-full h-full object-contain" />
               </div>
               <div className="flex flex-col">
                 <span className="font-serif text-lg font-bold tracking-wider text-[#E0E1DD] uppercase">
@@ -60,23 +65,41 @@ export default function Footer() {
               gracefully.
             </p>
 
-            <span className="flex items-center gap-2 px-3 py-1.5 border border-[#778DA9]/15 bg-[#1B263B]/20 text-[#778DA9] text-[9.5px] font-mono uppercase tracking-widest">
-              <Compass className="w-3.5 h-3.5 animate-spin" style={{ animationDuration: '24s' }} />
-              <span>Accra HQ // Ready for Distributed Deployment</span>
-            </span>
+            
           </div>
 
-          {/* Nav column 1: Portal Navigation */}
-          <div className="col-span-6 md:col-span-4 lg:col-span-2">
+          {/* Nav column 2: Contact Info */}
+          <div className="col-span-6 sm:col-span-6 md:col-span-4 lg:col-span-3 select-text">
             <h4 className="font-mono text-[9px] text-[#778DA9] tracking-widest uppercase mb-4">
-              // DIRECTORY PORTALS
+              // CONTACT INFO
+            </h4>
+            <div className="flex flex-col gap-3 font-mono text-[11px] text-[#778DA9]">
+              <span className="flex items-start gap-2">
+                <MapPin className="w-3 h-3 mt-0.5 shrink-0 text-[#415A77]" />
+                <span className="break-words">123 Innovation Drive,<br />Accra, Ghana</span>
+              </span>
+              <span className="flex items-center gap-2">
+                <Phone className="w-3 h-3 shrink-0 text-[#415A77]" />
+                <a href="tel:+233201234567" className="hover:text-[#E0E1DD] transition-colors break-words">+233 20 123 4567</a>
+              </span>
+              <span className="flex items-center gap-2">
+                <Mail className="w-3 h-3 shrink-0 text-[#415A77]" />
+                <a href="mailto:info@sankofalabs.com" className="hover:text-[#E0E1DD] transition-colors break-all">info@sankofalabs.com</a>
+              </span>
+            </div>
+          </div>
+
+          {/* Nav column 3: Quick Links */}
+          <div className="col-span-6 sm:col-span-3 md:col-span-4 lg:col-span-2">
+            <h4 className="font-mono text-[9px] text-[#778DA9] tracking-widest uppercase mb-4">
+              // QUICK LINKS
             </h4>
             <div className="flex flex-col gap-3">
               {footerNavItems.map((item) => (
                 <button
-                  key={item.id}
+                  key={`quick-${item.id}`}
                   onClick={() => navigate(item.href)}
-                  className="text-left font-serif text-sm text-[#778DA9] hover:text-[#E0E1DD] transition-colors  select-none w-fit"
+                  className="text-left font-mono text-[11px] text-[#778DA9] hover:text-[#E0E1DD] transition-colors select-none w-fit"
                 >
                   {item.label}
                 </button>
@@ -84,40 +107,32 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Nav column 2: Capabilities menu */}
-          <div className="col-span-6 md:col-span-4 lg:col-span-2">
+          {/* Nav column 4: Social Media */}
+          <div className="col-span-6 sm:col-span-3 md:col-span-4 lg:col-span-2">
             <h4 className="font-mono text-[9px] text-[#778DA9] tracking-widest uppercase mb-4">
-              // CORE STACKS
+              // SOCIAL MEDIA
             </h4>
-            <div className="flex flex-col gap-3 font-mono text-[11px] text-[#778DA9]">
-              <span className="hover:text-[#E0E1DD] transition-colors">TypeScript Architectures</span>
-              <span className="hover:text-[#E0E1DD] transition-colors">React Native Mobile Sync</span>
-              <span className="hover:text-[#E0E1DD] transition-colors">Gemini ML & AI Models</span>
-              <span className="hover:text-[#E0E1DD] transition-colors">PostgreSQL Database Optimization</span>
-              <span className="hover:text-[#E0E1DD] transition-colors">Google Cloud Containerization</span>
+            <div className="flex flex-col gap-3">
+              {socialLinks.map(({ id, label, href, Icon }) => (
+                <a
+                  key={id}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 font-mono text-[11px] text-[#778DA9] hover:text-[#E0E1DD] transition-colors w-fit group"
+                >
+                  <Icon className="w-3.5 h-3.5 shrink-0 group-hover:text-[#E0E1DD] transition-colors" />
+                  <span>{label}</span>
+                </a>
+              ))}
             </div>
-          </div>
-
-          {/* Nav column 3: Office hours */}
-          <div className="col-span-12 md:col-span-4 lg:col-span-3 select-text">
-            <h4 className="font-mono text-[9px] text-[#778DA9] tracking-widest uppercase mb-4">
-              // COMMUNICATIVE HOURS
-            </h4>
-            <p className="font-sans text-xs text-[#778DA9] leading-relaxed mb-4">
-              Monday through Friday <br />
-              09:00 AM – 06:00 PM GMT
-            </p>
-            <span className="inline-flex items-center gap-1.5 text-[10px] font-mono text-[#E0E1DD]">
-              <Sparkles className="w-3 h-3 text-[#778DA9]" />
-              <span>Awwwards Inspired Craft</span>
-            </span>
           </div>
         </div>
 
         {/* Lower layout element */}
         <div className="pt-12 flex flex-col md:flex-row items-center justify-between gap-6 font-mono text-[9.5px] text-[#778DA9] select-text">
           <div className="text-center md:text-left">
-            <span>&copy; {currentYear} SANKOFA LABS. ALL REVERSED RIGHTS PRESERVED.</span>
+            <span>&copy; {currentYear} SANKOFA LABS. ALL RIGHTS RESERVED.</span>
             <span className="block md:inline md:ml-4 text-[8px] tracking-wide text-[#778DA9]/50">
               LEARNED FROM THE PAST, ENGINEERING THE SCALABLE FUTURE.
             </span>
