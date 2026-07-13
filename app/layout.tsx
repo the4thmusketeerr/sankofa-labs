@@ -9,9 +9,9 @@ import Navbar from '@/src/components/Navbar';
 import Footer from '@/src/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Sankofa Labs — Digital Craftsmanship',
+  title: 'Adansi Labs — Digital Craftsmanship',
   description:
-    'Sankofa Labs designs and engineers bespoke software platforms, advanced web architectures, responsive mobile systems, and AI interfaces for ambitious businesses.',
+    'Adansi Labs designs and engineers bespoke software platforms, advanced web architectures, responsive mobile systems, and AI interfaces for ambitious businesses.',
 };
 
 export default function RootLayout({
@@ -23,7 +23,7 @@ export default function RootLayout({
     <html lang="en">
       <body>
         <div
-          id="sankofa-root-wrapper"
+          id="adansi-root-wrapper"
           className="min-h-screen bg-[#0D1B2A] text-[#E0E1DD] selection:bg-[#778DA9]/30 selection:text-white antialiased overflow-x-hidden relative"
         >
           {/* Absolute header background texture */}

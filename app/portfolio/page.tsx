@@ -7,9 +7,9 @@ import type { Metadata } from 'next';
 import PortfolioShowcase from '@/src/components/PortfolioShowcase';
 
 export const metadata: Metadata = {
-  title: 'Portfolio — Sankofa Labs',
+  title: 'Portfolio — Adansi Labs',
   description:
-    'Explore our full case study portfolio — bespoke software, mobile apps, and AI projects crafted by Sankofa Labs.',
+    'Explore our full case study portfolio — bespoke software, mobile apps, and AI projects crafted by Adansi Labs.',
 };
 
 export default function PortfolioPage() {

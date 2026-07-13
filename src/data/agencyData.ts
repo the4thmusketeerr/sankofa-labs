@@ -140,7 +140,7 @@ export const PORTFOLIO_DATA: PortfolioProject[] = [
   {
     id: 'nkyimu',
     title: 'Nkyimu: Cultural Language Preservation Portal',
-    client: 'The Sankofa Language Foundation',
+    client: 'The Adansi Language Foundation',
     industry: 'Education',
     year: '2023',
     category: 'Web Experience & Generative AI',
@@ -162,9 +162,9 @@ export const PORTFOLIO_DATA: PortfolioProject[] = [
 export const TIMELINE_DATA: TimelineEvent[] = [
   {
     year: '2022',
-    title: 'The Seed & Meaning of Sankofa',
-    subtitle: 'Sankofa - "Go back and retrieve it"',
-    description: 'Sankofa Labs was born out of a simple core ideology: in order to build an innovative digital future, we must research and master the timeless foundation of engineering and craftsmanship from our ancestry. We opened our first small design room in Accra with three elite engineers.'
+    title: 'The Seed & Meaning of Adansi',
+    subtitle: 'Adansi - "Go back and retrieve it"',
+    description: 'Adansi Labs was born out of a simple core ideology: in order to build an innovative digital future, we must research and master the timeless foundation of engineering and craftsmanship from our ancestry. We opened our first small design room in Accra with three elite engineers.'
   },
   {
     year: '2023',
@@ -176,7 +176,7 @@ export const TIMELINE_DATA: TimelineEvent[] = [
     year: '2024',
     title: 'Scaling up FinTech Landscapes',
     subtitle: 'Connecting the Unbanked',
-    description: 'We collaborated with national scale actors to build complex SMS and offline transactional backends. Sankofa Labs expanded its reach, enabling global companies in London, Accra, and Silicon Valley to build highly responsive software tailored for emerging economic powers.'
+    description: 'We collaborated with national scale actors to build complex SMS and offline transactional backends. Adansi Labs expanded its reach, enabling global companies in London, Accra, and Silicon Valley to build highly responsive software tailored for emerging economic powers.'
   },
   {
     year: '2025',
@@ -190,7 +190,7 @@ export const VALUES_DATA: ValueItem[] = [
   {
     id: 'innovation',
     title: 'Rooted Innovation',
-    accentText: 'SANKOFA SPIRIT',
+    accentText: 'ADANSI SPIRIT',
     description: 'We invent from first-principles of software architecture, combining historical engineering wisdom with cutting edge technologies like Generative AI and low-latency databases.'
   },
   {

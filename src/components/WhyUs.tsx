@@ -29,7 +29,7 @@ export default function WhyUs() {
           <div className="lg:col-span-5">
             <span className="font-mono text-[10px] tracking-widest text-[#778DA9] uppercase block mb-4">// TIMING & STANDARDS</span>
             <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-[#E0E1DD] leading-tight mb-8">
-              Why Leaders Choose <span className="italic font-semibold text-[#778DA9]">Sankofa Labs</span>
+              Why Leaders Choose <span className="italic font-semibold text-[#778DA9]">Adansi Labs</span>
             </h2>
             
             <p className="font-sans text-[#778DA9] text-sm md:text-base leading-relaxed mb-8 select-text">

@@ -16,10 +16,10 @@ const footerNavItems = [
 ];
 
 const socialLinks = [
-  { id: 'instagram', label: 'Instagram', href: 'https://instagram.com/sankofalabs', Icon: Instagram },
-  { id: 'twitter', label: 'Twitter / X', href: 'https://twitter.com/sankofalabs', Icon: Twitter },
-  { id: 'linkedin', label: 'LinkedIn', href: 'https://linkedin.com/company/sankofalabs', Icon: Linkedin },
-  { id: 'facebook', label: 'Facebook', href: 'https://facebook.com/sankofalabs', Icon: Facebook },
+  { id: 'instagram', label: 'Instagram', href: 'https://instagram.com/adansilabs', Icon: Instagram },
+  { id: 'twitter', label: 'Twitter / X', href: 'https://twitter.com/adansilabs', Icon: Twitter },
+  { id: 'linkedin', label: 'LinkedIn', href: 'https://linkedin.com/company/adansilabs', Icon: Linkedin },
+  { id: 'facebook', label: 'Facebook', href: 'https://facebook.com/adansilabs', Icon: Facebook },
 ];
 
 export default function Footer() {
@@ -50,7 +50,7 @@ export default function Footer() {
               </div>
               <div className="flex flex-col">
                 <span className="font-serif text-lg font-bold tracking-wider text-[#E0E1DD] uppercase">
-                  Sankofa <span className="text-[#778DA9]">Labs</span>
+                  Adansi <span className="text-[#778DA9]">Labs</span>
                 </span>
                 <span className="text-[9px] font-mono tracking-widest text-[#778DA9] leading-none uppercase">
                   Digital Craftsmanship
@@ -84,7 +84,7 @@ export default function Footer() {
               </span>
               <span className="flex items-center gap-2">
                 <Mail className="w-3 h-3 shrink-0 text-[#415A77]" />
-                <a href="mailto:info@sankofalabs.com" className="hover:text-[#E0E1DD] transition-colors break-all">info@sankofalabs.com</a>
+                <a href="mailto:info@adansilabs.com" className="hover:text-[#E0E1DD] transition-colors break-all">info@adansilabs.com</a>
               </span>
             </div>
           </div>
@@ -132,7 +132,7 @@ export default function Footer() {
         {/* Lower layout element */}
         <div className="pt-12 flex flex-col md:flex-row items-center justify-between gap-6 font-mono text-[9.5px] text-[#778DA9] select-text">
           <div className="text-center md:text-left">
-            <span>&copy; {currentYear} SANKOFA LABS. ALL RIGHTS RESERVED.</span>
+            <span>&copy; {currentYear} ADANSI LABS. ALL RIGHTS RESERVED.</span>
             <span className="block md:inline md:ml-4 text-[8px] tracking-wide text-[#778DA9]/50">
               LEARNED FROM THE PAST, ENGINEERING THE SCALABLE FUTURE.
             </span>

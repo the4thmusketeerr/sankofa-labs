@@ -23,7 +23,7 @@ export default function Hero({ onViewWork, onStartProject }: HeroProps) {
       {/* <div className="absolute top-36 left-8 md:left-12 hidden lg:flex items-center gap-2 text-xs font-mono text-[#778DA9]/40 tracking-widest select-none">
         <span>LOC // ACCRA, GHANA</span>
         <span className="w-1.5 h-1.5 bg-[#415A77]/40 rounded-full" />
-        <span>SANKOFA CORE v1.02</span>
+        <span>ADANSI CORE v1.02</span>
       </div> */}
 
       <div className="absolute top-36 right-8 md:right-12 hidden lg:block text-xs font-mono text-[#778DA9]/40 tracking-widest select-none uppercase">
@@ -130,7 +130,7 @@ export default function Hero({ onViewWork, onStartProject }: HeroProps) {
               <div className="flex items-center gap-2">
                 <Activity className="w-4 h-4 text-[#778DA9] animate-pulse" />
                 <span className="font-mono text-[10px] text-[#E0E1DD] tracking-wider uppercase">
-                  Sankofa Gateway Live
+                  Adansi Gateway Live
                 </span>
               </div>
               <div className="flex gap-1.5">
@@ -193,7 +193,7 @@ export default function Hero({ onViewWork, onStartProject }: HeroProps) {
             <div className="flex items-center gap-2 mb-3">
               <Terminal className="w-3.5 h-3.5 text-[#778DA9]" />
               <span className="font-mono text-[9px] text-[#778DA9] tracking-wider uppercase">
-                sankofa-sync.ts
+                adansi-sync.ts
               </span>
             </div>
             <pre className="font-mono text-[9px] text-left text-blue-100/90 leading-relaxed overflow-x-hidden">
@@ -208,7 +208,7 @@ export default function Hero({ onViewWork, onStartProject }: HeroProps) {
                 <span className="text-[#a5d6ff]">const</span>{" "}
                 <span className="text-[#79c0ff]">buildFuture</span> ={" "}
                 <span className="text-[#ff7b72]">await</span>{" "}
-                <span className="text-emerald-400">Sankofa</span>.
+                <span className="text-emerald-400">Adansi</span>.
                 <span className="text-[#79c0ff]">init</span>(&#123; <br />
                 &nbsp;&nbsp;wisdom:{" "}
                 <span className="text-[#79c0ff]">retrievePast</span>(), <br />

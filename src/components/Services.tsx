@@ -44,7 +44,7 @@ export default function Services() {
           </div>
           <div className="md:col-span-5 md:pl-10">
             <p className="font-sans text-sm md:text-base text-[#778DA9] leading-relaxed">
-              We reject standard solutions and cookie-cutter frameworks. Sankofa Labs combines foundational architectural perfection with cutting-edge innovations to engineer high-consequence tools.
+              We reject standard solutions and cookie-cutter frameworks. Adansi Labs combines foundational architectural perfection with cutting-edge innovations to engineer high-consequence tools.
             </p>
           </div>
         </div>

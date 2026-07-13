@@ -1,6 +1,6 @@
 {
-  "name": "Sankofa Labs",
-  "description": "Premium modern portfolio website for Sankofa Labs, a premier software development agency building world-class web, mobile, and AI solutions.",
+  "name": "Adansi Labs",
+  "description": "Premium modern portfolio website for Adansi Labs, a premier software development agency building world-class web, mobile, and AI solutions.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

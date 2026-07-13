@@ -88,8 +88,8 @@ export default function ContactSection() {
                 </div>
                 <div>
                   <span className="block font-mono text-[9px] text-[#778DA9] uppercase tracking-wider mb-0.5">ESTABLISHED EMAIL CORRESPONDENCE</span>
-                  <a href="mailto:hello@sankofalabs.io" className="font-serif text-lg text-[#E0E1DD] hover:text-[#778DA9] transition-colors ">
-                    hello@sankofalabs.io
+                  <a href="mailto:hello@adansilabs.io" className="font-serif text-lg text-[#E0E1DD] hover:text-[#778DA9] transition-colors ">
+                    hello@adansilabs.io
                   </a>
                 </div>
               </div>
@@ -296,7 +296,7 @@ export default function ContactSection() {
                   </div>
 
                   <span className="font-mono text-[9px] text-green-400 tracking-wider block mb-2 uppercase">TRANSMISSION ENCRYPTED & LOGGED</span>
-                  <h3 className="font-serif text-3xl font-bold text-[#E0E1DD] mb-4">Sankofa Blueprint Logged.</h3>
+                  <h3 className="font-serif text-3xl font-bold text-[#E0E1DD] mb-4">Adansi Blueprint Logged.</h3>
                   
                   <p className="font-sans text-xs md:text-sm text-[#778DA9] leading-relaxed max-w-md mx-auto mb-8">
                     We appreciate your outreach. Our principal developer has cataloged your requirements. An encrypted proposal outline or voice schedule link will be dispatched to your coordinates within 12 standard business hours.

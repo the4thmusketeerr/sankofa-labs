@@ -29,7 +29,7 @@ export default function AboutSection() {
           </h2>
           <div className="w-16 h-[2px] bg-[#778DA9]/50 mb-8" />
           <p className="font-sans text-base md:text-xl text-[#778DA9] leading-relaxed select-text">
-            Sankofa Labs is named after the sacred Ghanaian Adinkra symbol <strong>Sankofa</strong>—which translates to <em>"Go back and retrieve it."</em> It signifies learning from timeless, foundational laws of mathematics, craftsmanship, and human experiences to construct a bulletproof digital future.
+            Adansi Labs is named after the sacred Ghanaian Adinkra symbol <strong>Adansi</strong>—which translates to <em>"Go back and retrieve it."</em> It signifies learning from timeless, foundational laws of mathematics, craftsmanship, and human experiences to construct a bulletproof digital future.
           </p>
         </div>
 
@@ -49,7 +49,7 @@ export default function AboutSection() {
         <div className="mb-32">
           <div className="max-w-xl mb-16 select-text">
             <span className="font-mono text-[10px] text-[#778DA9] tracking-widest uppercase block mb-4">// CHRONICLES</span>
-            <h3 className="font-serif text-3xl md:text-4xl font-bold text-[#E0E1DD]">The Sankofa Evolution</h3>
+            <h3 className="font-serif text-3xl md:text-4xl font-bold text-[#E0E1DD]">The Adansi Evolution</h3>
             <p className="font-sans text-[#778DA9] text-xs md:text-sm leading-relaxed mt-2">A timeline highlighting our progression from a boutique design room to an elite engineering studio.</p>
           </div>
 
@@ -173,7 +173,7 @@ export default function AboutSection() {
             </div>
 
             <div className="relative z-10">
-              <span className="block font-serif text-lg font-bold text-[#E0E1DD] mb-2 uppercase tracking-wide">Sankofa Craft Standard</span>
+              <span className="block font-serif text-lg font-bold text-[#E0E1DD] mb-2 uppercase tracking-wide">Adansi Craft Standard</span>
               <p className="font-mono text-[9px] text-[#778DA9]">CRAFT_ID_GH_8923A // STRICT COMPILATION</p>
             </div>
             

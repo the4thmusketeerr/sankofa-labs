@@ -55,12 +55,12 @@ export default function Navbar() {
           onClick={() => navigate('/')}
           className="flex items-center gap-3  group select-none"
         >
-          <div className="relative w-9 h-9 flex items-center justify-center border-2 border-[#778DA9] transition-transform duration-500 group-hover:rotate-45">
+          <div className="relative w-12 h-12 flex items-center justify-center border-2 border-[#778DA9] transition-transform duration-500 group-hover:rotate-45">
             <img src="/logo.png" alt="SL Logo" className="w-full h-full object-contain group-hover:-rotate-45 transition-transform duration-500" />
           </div>
           <div className="flex flex-col">
             <span className="font-serif text-lg font-bold tracking-wider text-[#E0E1DD] uppercase">
-              Sankofa <span className="text-[#778DA9]">Labs</span>
+              Adansi <span className="text-[#778DA9]">Labs</span>
             </span>
             <span className="text-[9px] font-mono tracking-widest text-[#778DA9] leading-none uppercase">
               Digital Craftsmanship

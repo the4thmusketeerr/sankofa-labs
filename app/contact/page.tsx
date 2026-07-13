@@ -7,9 +7,9 @@ import type { Metadata } from 'next';
 import ContactSection from '@/src/components/ContactSection';
 
 export const metadata: Metadata = {
-  title: 'Contact — Sankofa Labs',
+  title: 'Contact — Adansi Labs',
   description:
-    'Start your project with Sankofa Labs. Reach out to our team to discuss your software, mobile, or AI project.',
+    'Start your project with Adansi Labs. Reach out to our team to discuss your software, mobile, or AI project.',
 };
 
 export default function ContactPage() {
